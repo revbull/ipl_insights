@@ -1,7 +1,7 @@
 {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "teamA": "Andaman Admirals",
-    "teamB": "JK Northern Warriors, 21st Match, Group B, Indian Softball Cricket League 2026",
+    "teamB": "Telangana Singhams, 25th Match, Group B, Indian Softball Cricket League 2026",
     "teamA_logo": "https://h.cricapi.com/img/icon512.png",
     "teamB_logo": "https://h.cricapi.com/img/icon512.png",
     "venue": "Acharya Stadium, Bengaluru",
@@ -21,11 +21,11 @@
             "role": "Bowler"
         },
         {
-            "name": "JK Northern Warriors, 21st Match, Group B, Indian Softball Cricket League 2026 Key Batter",
+            "name": "Telangana Singhams, 25th Match, Group B, Indian Softball Cricket League 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "JK Northern Warriors, 21st Match, Group B, Indian Softball Cricket League 2026 Strike Bowler",
+            "name": "Telangana Singhams, 25th Match, Group B, Indian Softball Cricket League 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
