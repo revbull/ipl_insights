@@ -1,10 +1,10 @@
 {
-    "date": "2026-12-05",
-    "teamA": "Meru Thunders",
-    "teamB": "Punjab Titans, 5th Match, Super 90 League 2026",
-    "teamA_logo": "https://h.cricapi.com/img/icon512.png",
-    "teamB_logo": "https://h.cricapi.com/img/icon512.png",
-    "venue": "Gymkhana Club Ground, Nairobi",
+    "date": "2026-12-06",
+    "teamA": "Italy",
+    "teamB": "Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+    "teamA_logo": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48",
+    "teamB_logo": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48",
+    "venue": "Mulpani Cricket Ground, Kathmandu",
     "formA": "W L W W L",
     "formB": "L W L L W",
     "formA_icons": "\ud83d\udfe9 \ud83d\udfe5 \ud83d\udfe9 \ud83d\udfe9 \ud83d\udfe5",
@@ -13,19 +13,19 @@
     "projected": "150\u2013190 runs",
     "players": [
         {
-            "name": "Meru Thunders Key Batter",
+            "name": "Italy Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Meru Thunders Strike Bowler",
+            "name": "Italy Strike Bowler",
             "role": "Bowler"
         },
         {
-            "name": "Punjab Titans, 5th Match, Super 90 League 2026 Key Batter",
+            "name": "Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Punjab Titans, 5th Match, Super 90 League 2026 Strike Bowler",
+            "name": "Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
@@ -34,5 +34,5 @@
         "teamA_prob": 64.3,
         "teamB_prob": 35.7
     },
-    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Meru Thunders appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Meru Thunders entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
+    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Italy appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Italy entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
 }
