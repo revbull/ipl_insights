@@ -1,7 +1,7 @@
 
 🏏 *Match Preview – Kuwait vs Jersey, 7th Match, ICC Cricket World Cup Qualifier Play-off 2026*
 
-📅 2026-12-07
+📅 2026-12-08
 🏟 Tribhuvan University International Cricket Ground, Kirtipur
 
 💡 *AI Prediction:*  
@@ -16,4 +16,4 @@ _Based on venue conditions, a projected scoring range of 150–190 runs, recent 
 📌 Pitch: Balanced wicket with moderate scoring conditions.
 
 🔗 Full Preview:
-https://revbull.github.io/ipl_insights/matches/2026-12-07.html
+https://revbull.github.io/ipl_insights/matches/2026-12-08.html
