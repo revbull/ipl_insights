@@ -1,9 +1,9 @@
 {
-    "date": "2026-12-12",
-    "teamA": "Bangladesh Women U19",
-    "teamB": "Sri Lanka Women U19, 4th Match, Group B, ACC Womens U19 Asia Cup 2026",
-    "teamA_logo": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=48",
-    "teamB_logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+    "date": "2026-12-13",
+    "teamA": "India Women U19",
+    "teamB": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026",
+    "teamA_logo": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=48",
+    "teamB_logo": "https://g.cricapi.com/iapi/4217-638101636632423042.webp?w=48",
     "venue": "ICC Academy Ground No 2, Dubai",
     "formA": "W L W W L",
     "formB": "L W L L W",
@@ -13,19 +13,19 @@
     "projected": "150\u2013190 runs",
     "players": [
         {
-            "name": "Bangladesh Women U19 Key Batter",
+            "name": "India Women U19 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Bangladesh Women U19 Strike Bowler",
+            "name": "India Women U19 Strike Bowler",
             "role": "Bowler"
         },
         {
-            "name": "Sri Lanka Women U19, 4th Match, Group B, ACC Womens U19 Asia Cup 2026 Key Batter",
+            "name": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Sri Lanka Women U19, 4th Match, Group B, ACC Womens U19 Asia Cup 2026 Strike Bowler",
+            "name": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
@@ -34,5 +34,5 @@
         "teamA_prob": 64.3,
         "teamB_prob": 35.7
     },
-    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Bangladesh Women U19 appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Bangladesh Women U19 entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
+    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with India Women U19 appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present India Women U19 entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
 }
