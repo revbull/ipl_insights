@@ -1,10 +1,10 @@
 {
-    "date": "2026-12-13",
-    "teamA": "India Women U19",
-    "teamB": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026",
-    "teamA_logo": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=48",
-    "teamB_logo": "https://g.cricapi.com/iapi/4217-638101636632423042.webp?w=48",
-    "venue": "ICC Academy Ground No 2, Dubai",
+    "date": "2026-12-14",
+    "teamA": "Saurashtra",
+    "teamB": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
+    "teamA_logo": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48",
+    "teamB_logo": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48",
+    "venue": "KSCA Cricket (2) Ground, Alur",
     "formA": "W L W W L",
     "formB": "L W L L W",
     "formA_icons": "\ud83d\udfe9 \ud83d\udfe5 \ud83d\udfe9 \ud83d\udfe9 \ud83d\udfe5",
@@ -13,19 +13,19 @@
     "projected": "150\u2013190 runs",
     "players": [
         {
-            "name": "India Women U19 Key Batter",
+            "name": "Saurashtra Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "India Women U19 Strike Bowler",
+            "name": "Saurashtra Strike Bowler",
             "role": "Bowler"
         },
         {
-            "name": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026 Key Batter",
+            "name": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026 Strike Bowler",
+            "name": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27 Strike Bowler",
             "role": "Bowler"
         }
     ],
@@ -34,5 +34,5 @@
         "teamA_prob": 64.3,
         "teamB_prob": 35.7
     },
-    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with India Women U19 appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present India Women U19 entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
+    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Saurashtra appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Saurashtra entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
 }
