@@ -1,10 +1,10 @@
 {
-    "date": "2026-12-14",
-    "teamA": "Saurashtra",
-    "teamB": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-    "teamA_logo": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48",
-    "teamB_logo": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48",
-    "venue": "KSCA Cricket (2) Ground, Alur",
+    "date": "2026-12-16",
+    "teamA": "Bhutan",
+    "teamB": "Bahrain, 2nd Match, Bhutan T20I Tri-Series, 2026",
+    "teamA_logo": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48",
+    "teamB_logo": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48",
+    "venue": "Gelephu International Cricket Ground, Gelephu",
     "formA": "W L W W L",
     "formB": "L W L L W",
     "formA_icons": "\ud83d\udfe9 \ud83d\udfe5 \ud83d\udfe9 \ud83d\udfe9 \ud83d\udfe5",
@@ -13,19 +13,19 @@
     "projected": "150\u2013190 runs",
     "players": [
         {
-            "name": "Saurashtra Key Batter",
+            "name": "Bhutan Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Saurashtra Strike Bowler",
+            "name": "Bhutan Strike Bowler",
             "role": "Bowler"
         },
         {
-            "name": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27 Key Batter",
+            "name": "Bahrain, 2nd Match, Bhutan T20I Tri-Series, 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27 Strike Bowler",
+            "name": "Bahrain, 2nd Match, Bhutan T20I Tri-Series, 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
@@ -34,5 +34,5 @@
         "teamA_prob": 64.3,
         "teamB_prob": 35.7
     },
-    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Saurashtra appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Saurashtra entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
+    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Bhutan appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Bhutan entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
 }
