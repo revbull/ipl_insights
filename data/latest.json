@@ -1,9 +1,9 @@
 {
-    "date": "2026-12-18",
-    "teamA": "Thailand",
-    "teamB": "Philippines, 2nd Match, Thailand T20I Tri-Series, 2026",
+    "date": "2026-12-19",
+    "teamA": "Philippines",
+    "teamB": "Singapore, 3rd Match, Thailand T20I Tri-Series, 2026",
     "teamA_logo": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48",
-    "teamB_logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48",
+    "teamB_logo": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48",
     "venue": "Terdthai Cricket Ground, Bangkok",
     "formA": "W L W W L",
     "formB": "L W L L W",
@@ -13,19 +13,19 @@
     "projected": "150\u2013190 runs",
     "players": [
         {
-            "name": "Thailand Key Batter",
+            "name": "Philippines Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Thailand Strike Bowler",
+            "name": "Philippines Strike Bowler",
             "role": "Bowler"
         },
         {
-            "name": "Philippines, 2nd Match, Thailand T20I Tri-Series, 2026 Key Batter",
+            "name": "Singapore, 3rd Match, Thailand T20I Tri-Series, 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Philippines, 2nd Match, Thailand T20I Tri-Series, 2026 Strike Bowler",
+            "name": "Singapore, 3rd Match, Thailand T20I Tri-Series, 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
@@ -34,5 +34,5 @@
         "teamA_prob": 64.3,
         "teamB_prob": 35.7
     },
-    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Thailand appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Thailand entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
+    "ai_summary": "Based on venue conditions, a projected scoring range of 150\u2013190 runs, recent form (with Philippines appearing slightly stronger), and the pitch profile ('Balanced wicket with moderate scoring conditions.'), this matchup appears to present Philippines entering as clear favorites. Early momentum and top-order execution will likely determine the winner."
 }
