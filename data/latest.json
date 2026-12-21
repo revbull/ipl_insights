@@ -1,8 +1,8 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "teamA": "Thailand",
-    "teamB": "Singapore, 4th Match, Thailand T20I Tri-Series, 2026",
-    "teamA_logo": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48",
+    "teamB": "Philippines, Final, Thailand T20I Tri-Series, 2026",
+    "teamA_logo": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48",
     "teamB_logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48",
     "venue": "Terdthai Cricket Ground, Bangkok",
     "formA": "W L W W L",
@@ -21,11 +21,11 @@
             "role": "Bowler"
         },
         {
-            "name": "Singapore, 4th Match, Thailand T20I Tri-Series, 2026 Key Batter",
+            "name": "Philippines, Final, Thailand T20I Tri-Series, 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Singapore, 4th Match, Thailand T20I Tri-Series, 2026 Strike Bowler",
+            "name": "Philippines, Final, Thailand T20I Tri-Series, 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
