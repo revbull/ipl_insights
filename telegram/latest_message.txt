@@ -1,7 +1,7 @@
 
 🏏 *Match Preview – Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026*
 
-📅 2026-12-22
+📅 2026-12-23
 🏟 Terdthai Cricket Ground, Bangkok
 
 💡 *AI Prediction:*  
@@ -16,4 +16,4 @@ _Based on venue conditions, a projected scoring range of 150–190 runs, recent 
 📌 Pitch: Balanced wicket with moderate scoring conditions.
 
 🔗 Full Preview:
-https://revbull.github.io/ipl_insights/matches/2026-12-22.html
+https://revbull.github.io/ipl_insights/matches/2026-12-23.html
