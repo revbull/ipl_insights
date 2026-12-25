@@ -1,9 +1,9 @@
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "teamA": "Thailand",
-    "teamB": "Philippines, Final, Thailand T20I Tri-Series, 2026",
-    "teamA_logo": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48",
-    "teamB_logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48",
+    "teamB": "Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
+    "teamA_logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48",
+    "teamB_logo": "https://h.cricapi.com/img/icon512.png",
     "venue": "Terdthai Cricket Ground, Bangkok",
     "formA": "W L W W L",
     "formB": "L W L L W",
@@ -21,11 +21,11 @@
             "role": "Bowler"
         },
         {
-            "name": "Philippines, Final, Thailand T20I Tri-Series, 2026 Key Batter",
+            "name": "Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026 Key Batter",
             "role": "Batsman"
         },
         {
-            "name": "Philippines, Final, Thailand T20I Tri-Series, 2026 Strike Bowler",
+            "name": "Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026 Strike Bowler",
             "role": "Bowler"
         }
     ],
